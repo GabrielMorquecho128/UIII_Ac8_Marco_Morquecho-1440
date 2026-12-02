@@ -19,3 +19,7 @@
 ![alt text](image-7.png)
 ## inter linear
 ![alt text](image-8.png)
+## red neuronal
+![alt text](image-9.png)
+## resultados
+![alt text](image-10.png)
